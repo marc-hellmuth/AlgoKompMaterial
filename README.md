@@ -6,7 +6,7 @@ Uebungen: Di 17:15 (SG 3-10) und Fr 13:15 (SG 3-12)
 
 * Vorlesung am 10.12 entfaellt. 
 * Nov 13, Update Skript 4.1 + Uebung 5(2)
-
+* Nov 27, Update Skript 4.2 + 4.3
 
 ## Übungsblätter 
 * ab 10.11.: Uebung 3 (Aufg 1-5) 
