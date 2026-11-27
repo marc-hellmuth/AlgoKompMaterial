@@ -11,4 +11,5 @@ Uebungen: Di 17:15 (SG 3-10) und Fr 13:15 (SG 3-12)
 ## Übungsblätter 
 * ab 10.11.: Uebung 3 (Aufg 1-5) 
 * ab 17.11.: Uebung 3 (Aufg 6-8) 
-* ab 24.11.: Uebung 4 (Aufg 1-4) 
+* ab 24.11.: Uebung 4 (Aufg 1-2) 
+* ab 01.12.: Uebung 4 (Aufg 3-4) + Uebung 5 (Aufg 1-3)
