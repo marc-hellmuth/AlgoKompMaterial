@@ -9,7 +9,7 @@ Uebungen: Di 17:15 (SG 3-10) und Fr 13:15 (SG 3-12)
 * Nov 27, Update Skript 4.2 + 4.3
 * Dec 03, Update Skript 4.3
 * Dec 04, Update Skript 4.3
-* Dec 04, PDF-Skript bit Kap 3 online
+* Dec 04, PDF-Skript bis Kap 3 online
 
 ## Übungsblätter 
 * ab 10.11.: Uebung 3 (Aufg 1-5) 
@@ -17,3 +17,4 @@ Uebungen: Di 17:15 (SG 3-10) und Fr 13:15 (SG 3-12)
 * ab 24.11.: Uebung 4 (Aufg 1-2) 
 * ab 01.12.: Uebung 4 (Aufg 3-4) 
 * ab 08.12.: Uebung 5 
+* ab 15.12.: Uebung 6 
