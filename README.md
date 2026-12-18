@@ -24,4 +24,4 @@ Vorlesung am 14.01.27 entfällt. Sie sind aber eingeladen zu meinem Vortrag in d
 * ab 01.12.: Uebung 4 (Aufg 3-4) 
 * ab 08.12.: Uebung 5 
 * ab 15.12.: Uebung 6 
-* ab 05.01.: Uebung 4e+5 und Uebung 7
+* ab 05.01.: Uebung 6 (4e+5) und Uebung 7
