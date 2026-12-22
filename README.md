@@ -16,6 +16,7 @@ Vorlesung am 14.01.27 entfällt. Sie sind aber eingeladen zu meinem Vortrag in d
 * Dec 14, Update Skript 5
 * Vorlesungsfreie Zeit: 21.12.26 - 02.01.27 
 * Dec 18, Update Skript 5
+* Dec 22, PDF-Skript bis Kap 4 online
 
 ## Übungsblätter 
 * ab 10.11.: Uebung 3 (Aufg 1-5) 
